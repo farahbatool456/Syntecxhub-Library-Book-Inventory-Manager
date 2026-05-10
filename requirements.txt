@@ -1,0 +1,9 @@
+# Library Book Inventory Manager
+# No third-party dependencies required.
+# Uses only Python standard library modules:
+#   - json       (data persistence)
+#   - os         (file/directory handling)
+#   - sys        (exit, platform detection)
+#   - datetime   (due-date calculations)
+#
+# Python version: 3.8+

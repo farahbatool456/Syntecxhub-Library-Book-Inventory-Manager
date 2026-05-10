@@ -1,0 +1,101 @@
+{
+  "ISBN-001": {
+    "isbn": "ISBN-001",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Technology",
+    "total_copies": 5,
+    "available": 4,
+    "issued_to": {
+      "MEM-101": "2026-05-20"
+    }
+  },
+  "ISBN-002": {
+    "isbn": "ISBN-002",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "genre": "Technology",
+    "total_copies": 2,
+    "available": 2,
+    "issued_to": {}
+  },
+  "ISBN-003": {
+    "isbn": "ISBN-003",
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "total_copies": 4,
+    "available": 4,
+    "issued_to": {}
+  },
+  "ISBN-004": {
+    "isbn": "ISBN-004",
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "genre": "Fiction",
+    "total_copies": 2,
+    "available": 1,
+    "issued_to": {
+      "MEM-205": "2026-04-28"
+    }
+  },
+  "ISBN-005": {
+    "isbn": "ISBN-005",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "total_copies": 3,
+    "available": 3,
+    "issued_to": {}
+  },
+  "ISBN-006": {
+    "isbn": "ISBN-006",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "genre": "Psychology",
+    "total_copies": 2,
+    "available": 0,
+    "issued_to": {
+      "MEM-312": "2026-05-15",
+      "MEM-400": "2026-05-18"
+    }
+  },
+  "ISBN-007": {
+    "isbn": "ISBN-007",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "genre": "Fiction",
+    "total_copies": 3,
+    "available": 3,
+    "issued_to": {}
+  },
+  "ISBN-008": {
+    "isbn": "ISBN-008",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "Self-Help",
+    "total_copies": 2,
+    "available": 2,
+    "issued_to": {}
+  },
+  "ISBN-009": {
+    "isbn": "ISBN-009",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "total_copies": 3,
+    "available": 2,
+    "issued_to": {
+      "MEM-550": "2026-05-22"
+    }
+  },
+  "ISBN-010": {
+    "isbn": "ISBN-010",
+    "title": "Design Patterns",
+    "author": "Gang of Four",
+    "genre": "Technology",
+    "total_copies": 2,
+    "available": 2,
+    "issued_to": {}
+  }
+}
